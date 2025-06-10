@@ -281,27 +281,27 @@ section .container {
   gap: 100px;
 }
 section .container .section1 {
+  justify-content: flex-start;
+  align-items: end;
   display: flex;
-  height: 24.16%;
 }
 
-section .container .section1 .imge img {
+section .container .section1 .img {
+  height: 100%;
   width: 100%;
 }
 section .container .section1 .card {
   width: 36%;
   max-height: 304px;
   position: absolute;
-  bottom: 0%;
-  left: 17.5%;
   background-color: var(--bg-coloer);
   border-radius: 12px;
   border: 1px solid var(--primary-coloer);
   padding: 3%;
   display: grid;
   gap: 7.8%;
-
   box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  transform: translate(16.9%, 18.9%);
 }
 section .container .section1 .card .text {
   max-width: 100%;
@@ -336,8 +336,7 @@ section .container .section1 .card .text {
 @media screen and (min-width: 767px) and (max-width: 1024px) {
   section .container .section1 .card {
     width: 44%;
-    top: 309px;
-    left: 71px;
+
     border-radius: 6px;
   }
   section .container .section1 .card .text {
@@ -362,8 +361,6 @@ section .container .section1 .card .text {
 @media screen and (max-width: 767px) {
   section .container .section1 .card {
     width: 44%;
-    top: 190px;
-    left: 40px;
     border-radius: 3px;
   }
   section .container .section1 .card .text {
@@ -388,10 +385,7 @@ section .container .section1 .card .text {
     padding: 2%;
     font-size: 5px;
   }
-  section .container .section1 .card {
-    left: 30px;
-    top: 195px;
-  }
+
   section .container .section1 .card .text {
     font-size: 5px;
   }
